@@ -1,0 +1,137 @@
+/* Title */
+
+.title-1 {
+  font-size: 1.3125rem;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+.title-2 {
+  font-size: 1.3125rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+.title-3 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.title-4 {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.title-5 {
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+.title-6 {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+/* Headline */
+
+.headline-1 {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+.headline-2 {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+/* Body */
+
+.body-1 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.01em;
+}
+
+.body-2 {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.02em;
+}
+
+/* Callout */
+
+.callout-1 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 0.02em;
+}
+
+.callout-2 {
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.02em;
+}
+
+/* Footnote */
+
+.footnote-1 {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.02em;
+}
+
+.footnote-2 {
+  font-size: 0.6875rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.03em;
+}
+
+/* Caption */
+
+.caption-1 {
+  font-size: 0.625rem;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.04em;
+}
+
+.caption-2 {
+  font-size: 0.625rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.04em;
+}
+
+.caption-3 {
+  font-size: 0.4375rem;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.06em;
+}
+
+.caption-4 {
+  font-size: 0.4375rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.06em;
+}
