@@ -55,6 +55,7 @@
     "vitest": "latest"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0"
+    "@base-ui/react": "^1.9.0",
+    "classnames": "^2.5.1"
   }
 }
