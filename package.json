@@ -1,0 +1,37 @@
+{
+  "name": "ig-clone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky",
+    "eslint:fix": "pnpm -r --no-include-workspace-root --if-present run eslint:fix",
+    "prettier:fix": "pnpm -r --no-include-workspace-root --if-present run prettier:fix",
+    "test:run": "pnpm -r --no-include-workspace-root --if-present run test:run",
+    "build:app": "pnpm -r --no-include-workspace-root --if-present run build:app"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.30.1",
+  "type": "module",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0"
+  },
+  "lint-staged": {
+    "packages/ui-kit/**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}": [
+      "pnpm --filter ./packages/ui-kit run eslint:fix",
+      "pnpm --filter ./packages/ui-kit run prettier:fix"
+    ],
+    "packages/ui-kit/**/!(*.{js,jsx,mjs,cjs,ts,tsx,mts,cts})": "pnpm --filter ./packages/ui-kit run prettier:fix"
+  }
+}

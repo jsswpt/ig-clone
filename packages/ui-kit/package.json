@@ -1,0 +1,57 @@
+{
+  "name": "@ig-clone/ui-kit",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "watch:storybook": "storybook dev -p 6006",
+    "build": "tsc -b && vite build --config vite.lib.config.ts && tsc -p tsconfig.lib.json",
+    "build:app": "pnpm run build",
+    "build:storybook": "storybook build",
+    "eslint:fix": "eslint --fix --",
+    "prettier:fix": "sh -c 'prettier --write --ignore-unknown -- \"${@:-.}\"' --",
+    "test:run": "vitest run --passWithNoTests"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@chromatic-com/storybook": "latest",
+    "@eslint/js": "^10.0.1",
+    "@storybook/addon-a11y": "^11.0.7",
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/addon-vitest": "^11.0.7",
+    "@storybook/react-vite": "^11.0.7",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitest/browser-playwright": "latest",
+    "@vitest/coverage-v8": "latest",
+    "autoprefixer": "^10.7.1",
+    "cssnano": "^10.1.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "eslint-plugin-sort": "^4.0.0",
+    "eslint-plugin-storybook": "^11.0.7",
+    "globals": "^17.15.0",
+    "playwright": "latest",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.7",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.3",
+    "vitest": "latest"
+  }
+}
